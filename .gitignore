@@ -1,0 +1,26 @@
+# Сборка CMake
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+_deps/
+manual_test/
+
+# MSVC / Visual Studio / VS Code
+.vs/
+.vscode/
+*.sln
+*.vcxproj*
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+*.ilk
+*.exp
+*.zip
+x64/
+Debug/
+Release/
